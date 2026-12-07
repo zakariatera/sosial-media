@@ -1,0 +1,9 @@
+{
+  "name": "Zakariatera | Profile Card",
+  "short_name": "Zakariatera",
+  "description": "Profile card dan sosial media Zakariatera",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07070f",
+  "theme_color": "#07070f"
+}
